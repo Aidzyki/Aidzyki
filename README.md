@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="harbor.svg" alt="Aidzyki — Arch Linux / Hyprland. Ночной город у моря." width="100%" />
+  <a href="https://aidzyki.github.io/"><img src="harbor.svg" alt="Aidzyki — Arch Linux / Hyprland. Ночной город у моря." width="100%" /></a>
 </p>
 
 <p align="center">
